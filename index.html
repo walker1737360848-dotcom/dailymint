@@ -1,0 +1,110 @@
+
+    <!DOCTYPE html>
+    <html lang="zh-CN">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>DailyMint | 2026年07月21日 极简早报</title>
+        <style>
+            :root {
+                --bg-color: #F4F4F6;
+                --card-bg: #FFFFFF;
+                --text-main: #1D1D1F;
+                --text-light: #86868B;
+                --accent-color: #0066CC;
+            }
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+                background-color: var(--bg-color);
+                color: var(--text-main);
+                margin: 0;
+                padding: 0;
+                line-height: 1.6;
+            }
+            .header {
+                background-color: var(--card-bg);
+                padding: 40px 20px;
+                text-align: center;
+                border-bottom: 1px solid #E5E5EA;
+            }
+            .header h1 { margin: 0; font-size: 28px; font-weight: 700; letter-spacing: 2px; }
+            .header p { color: var(--text-light); font-size: 14px; margin-top: 10px; }
+            
+            .container {
+                max-width: 800px;
+                margin: 40px auto;
+                padding: 0 20px;
+            }
+            
+            .theme-section { margin-bottom: 40px; }
+            .theme-title {
+                font-size: 20px;
+                font-weight: 600;
+                color: var(--accent-color);
+                border-bottom: 2px solid var(--accent-color);
+                padding-bottom: 8px;
+                margin-bottom: 20px;
+                display: inline-block;
+            }
+            
+            .news-card {
+                background: var(--card-bg);
+                border-radius: 12px;
+                padding: 24px;
+                margin-bottom: 16px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.04);
+                transition: transform 0.2s ease;
+            }
+            .news-card:hover { transform: translateY(-2px); }
+            .news-title { font-size: 16px; font-weight: 600; margin-top: 0; margin-bottom: 12px; }
+            .news-title a { color: var(--text-main); text-decoration: none; }
+            .news-title a:hover { color: var(--accent-color); }
+            .news-summary { color: #48484A; font-size: 15px; margin-bottom: 0; }
+            
+            /* 预留打卡按钮样式 */
+            .punch-btn-container { text-align: center; margin: 40px 0 80px 0; }
+            .punch-btn {
+                background-color: var(--text-main);
+                color: white;
+                border: none;
+                padding: 14px 40px;
+                border-radius: 30px;
+                font-size: 16px;
+                font-weight: 600;
+                cursor: pointer;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            }
+            
+            .empty-state { text-align: center; color: var(--text-light); padding: 40px; }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>DailyMint</h1>
+            <p>专属大健康与微生态的高管情报局 · 2026年07月21日</p>
+        </div>
+        <div class="container">
+    <div class="theme-section"><div class="theme-title">企业动态</div>
+                <div class="news-card">
+                    <h3 class="news-title"><a href="https://36kr.com/p/3903739699005058?f=rss" target="_blank">硬氪首发 | 离子束装备商获超亿元融资，已批量导入光通信、核聚变、量子计算头部客户</a></h3>
+                    <p class="news-summary">博顿光电完成超亿元B+轮融资。公司专注于离子源及离子束超精密工艺设备，产品已批量导入光通信、核聚变、量子计算及半导体等头部客户。</p>
+                </div>
+                
+                <div class="news-card">
+                    <h3 class="news-title"><a href="https://36kr.com/p/3903383663478403?f=rss" target="_blank">谁还在卷参数？WAIC2026全是能干活的实体AI！</a></h3>
+                    <p class="news-summary">2026世界人工智能大会于7月17日至20日在上海举办，重点展示AI智能体、具身智能及基础设施在产业场景中的应用落地。</p>
+                </div>
+                
+                <div class="news-card">
+                    <h3 class="news-title"><a href="https://36kr.com/p/3903365398185857?f=rss" target="_blank">从“连得上”到“算得懂”，天基通算融合初创公司押注无人系统，首轮融资数千万元｜36氪首发</a></h3>
+                    <p class="news-summary">星联天枢完成数千万元天使轮融资，主营面向无人系统的卫星通算一体解决方案，旨在通过星上边缘计算提升处理效率。</p>
+                </div>
+                </div>
+            <div class="punch-btn-container">
+                <button class="punch-btn" onclick="alert('打卡功能及六边形战士图表即将上线！')">✅ 阅毕打卡 (+10 EXP)</button>
+            </div>
+        </div>
+        <script src="app.js"></script>
+    </body>
+    </html>
+    
